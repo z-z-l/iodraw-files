@@ -248,14 +248,14 @@
         </mxCell>
         <mxCell id="Ltr7hujwJmjISqQuYJcs-20" value="" style="shape=link;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="100" relative="1" as="geometry">
-            <mxPoint x="1000" y="460" as="sourcePoint" />
-            <mxPoint x="1000" y="590" as="targetPoint" />
+            <mxPoint x="1300" y="455" as="sourcePoint" />
+            <mxPoint x="1300" y="585" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Ltr7hujwJmjISqQuYJcs-21" value="" style="shape=link;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="100" relative="1" as="geometry">
-            <mxPoint x="1010" y="470" as="sourcePoint" />
-            <mxPoint x="1010" y="600" as="targetPoint" />
+            <mxPoint x="1150" y="450" as="sourcePoint" />
+            <mxPoint x="1150" y="580" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
