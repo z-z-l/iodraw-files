@@ -213,6 +213,11 @@
             <mxPoint x="1130" y="670" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="Ltr7hujwJmjISqQuYJcs-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=52.5;exitPerimeter=0;" edge="1" parent="1" source="Ltr7hujwJmjISqQuYJcs-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="532.4285714285714" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="Ltr7hujwJmjISqQuYJcs-8" value="" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
           <mxGeometry x="910" y="480" width="60" height="80" as="geometry" />
         </mxCell>
