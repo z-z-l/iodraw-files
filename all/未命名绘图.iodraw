@@ -216,17 +216,11 @@
         <mxCell id="Ltr7hujwJmjISqQuYJcs-8" value="" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
           <mxGeometry x="920" y="470" width="60" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="Ltr7hujwJmjISqQuYJcs-9" value="" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
-          <mxGeometry x="1070" y="470" width="60" height="80" as="geometry" />
-        </mxCell>
-        <mxCell id="Ltr7hujwJmjISqQuYJcs-10" value="" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
-          <mxGeometry x="1230" y="470" width="60" height="80" as="geometry" />
-        </mxCell>
         <mxCell id="Ltr7hujwJmjISqQuYJcs-12" value="" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
           <mxGeometry x="920" y="450" width="60" height="80" as="geometry" />
         </mxCell>
         <mxCell id="Ltr7hujwJmjISqQuYJcs-11" value="" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
-          <mxGeometry x="920" y="430" width="60" height="80" as="geometry" />
+          <mxGeometry x="920" y="450" width="60" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
